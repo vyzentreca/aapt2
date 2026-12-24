@@ -1,3 +1,11 @@
+# [1.2.0](https://github.com/vyzentreca/aapt2/compare/v1.1.0...v1.2.0) (2026-12-24)
+
+
+### Features
+
+* Bump to build-tools 37.0.0 ([39261da](https://github.com/vyzentreca/aapt2/commit/39261daa9a7d08169bf08d1d86e425cda0632dd2))
+* Bump to build-tools 37.0.0 ([f152ca6](https://github.com/vyzentreca/aapt2/commit/f152ca6ae1158ced4d88e4a4fe89a01fd713ea36))
+
 # [1.1.0](https://github.com/ReVanced/aapt2/compare/v1.0.0...v1.1.0) (2026-04-05)
 
 
